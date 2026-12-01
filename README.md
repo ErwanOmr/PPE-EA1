@@ -1,13 +1,13 @@
 # PPE EA1 — Projets de la semaine
 
 Dépôt de suivi de mes projets PPE (1re année de bachelor).
-Chaque projet a son propre dossier avec sa documentation (`README.md`, reprise de ma note HackMD) et son code source.
+Chaque projet est documenté dans une note HackMD.
 
 ## Projets
 
-| # | Projet | Techno | Dossier |
+| # | Projet | Techno | Documentation |
 |---|---|---|---|
-| 1 | Application de gestion d'une bibliothèque (console) | C# / .NET 10 | [Projet1-Bibliotheque](./Projet1-Bibliotheque) |
+| 1 | Application de gestion d'une bibliothèque (console) | C# / .NET 10 | [Note HackMD](https://hackmd.io/@ErwanO/rJklggj1Qe) |
 
 ## Auteur
 
