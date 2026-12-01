@@ -1,6 +1,6 @@
 # PPE EA1 — Projets de la semaine
 
-Dépôt de suivi de mes projets PPE (1re année de bachelor), mis à jour chaque semaine.
+Dépôt de suivi de mes projets PPE (1re année de bachelor).
 Chaque projet a son propre dossier avec sa documentation (`README.md`, reprise de ma note HackMD) et son code source.
 
 ## Projets
