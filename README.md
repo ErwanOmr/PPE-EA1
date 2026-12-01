@@ -1,4 +1,4 @@
-# PPE EA1 — Projets de la semaine
+# PPE EA1 — Projets Personnels a l'école (1ere année)
 
 Dépôt de suivi de mes projets PPE (1re année de bachelor).
 Chaque projet est documenté dans une note HackMD.
