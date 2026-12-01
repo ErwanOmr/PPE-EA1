@@ -3,7 +3,7 @@
 Dépôt de suivi de mes projets PPE (1re année de bachelor).
 Chaque projet est documenté dans une note HackMD.
 
-## Projets
+## Semaine 05 — Algorithmique C# (module 319)
 
 | # | Projet | Techno | Documentation |
 |---|---|---|---|
